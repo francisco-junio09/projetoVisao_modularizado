@@ -1,0 +1,17 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+
+# Arquivos compilados Python
+*.pyc
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# Arquivos temporarios
+*.tmp
